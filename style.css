@@ -1547,6 +1547,13 @@ a, button, .ripple-card, .nav-link, .social-link {
   margin-top: 40px;
 }
 
+@media (max-width: 768px) {
+  .results-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(4, auto);
+  }
+}
+
 .result-card {
   background: rgba(255, 255, 255, 0.1);
   backdrop-filter: blur(15px);
@@ -1564,8 +1571,6 @@ a, button, .ripple-card, .nav-link, .social-link {
   box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
   border-color: var(--brand-accent);
 }
-
-
 
 .result-icon {
   margin-bottom: var(--space-16);
